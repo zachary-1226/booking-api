@@ -1,0 +1,16 @@
+[project]
+name = "booking-api"
+version = "1.0.0"
+description = "A clean, private local booking API system"
+authors = [{name = "Zachary"}]
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+	"aiosqlite>=0.22.1",
+	"asyncpg>=0.31.0",
+	"fastapi[standard]",
+	"httpx>=0.28.1",
+	"pyjwt>=2.10.1",
+	"redis>=7.1.0",
+	"sqlmodel>=0.0.30",
+]
